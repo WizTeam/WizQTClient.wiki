@@ -9,8 +9,12 @@ In file included from /home/bishop/bin/WizQTClient-master/src/sync/WizKMSync.cpp
             ^~~~~~~
 
 In file included from /usr/include/qt/QtCore/QWaitCondition:1:0,
+
                  from /home/bishop/bin/WizQTClient-master/src/sync/WizKMSync.h:6,
+
                  from /home/bishop/bin/WizQTClient-master/src/sync/WizKMSync.cpp:1:
+
 /usr/include/qt/QtCore/qwaitcondition.h:53:7: 附注：forward declaration of ‘class QMutex’
+
  class QMutex;
        ^~~~~~
