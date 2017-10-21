@@ -1,11 +1,11 @@
-#你们实在是太牛比了！！ 同行表示佩服！
-
-## 网页保存做的真好
-
-## 跨平台比印象笔记好太多(*是吗？*)
-
-## 最主要的，免费还有这么多功能。
-
-## 最最最主要的，你们还开源了！
-
-## 你们很牛！
+[ 61%] Building CXX object src/CMakeFiles/WizNote.dir/sync/WizKMSync.cpp.o
+In file included from /home/bishop/bin/WizQTClient-master/src/sync/WizKMSync.cpp:1:0:
+/home/bishop/bin/WizQTClient-master/src/sync/WizKMSync.h:100:12: 错误：field ‘m_mutex’ has incomplete type ‘QMutex’
+     QMutex m_mutex;
+            ^~~~~~~
+In file included from /usr/include/qt/QtCore/QWaitCondition:1:0,
+                 from /home/bishop/bin/WizQTClient-master/src/sync/WizKMSync.h:6,
+                 from /home/bishop/bin/WizQTClient-master/src/sync/WizKMSync.cpp:1:
+/usr/include/qt/QtCore/qwaitcondition.h:53:7: 附注：forward declaration of ‘class QMutex’
+ class QMutex;
+       ^~~~~~
